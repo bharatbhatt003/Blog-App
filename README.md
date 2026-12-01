@@ -1,5 +1,5 @@
 Subject: Shopify Store Audit for Serenity Hue – Growth Opportunities
-
+ok
 Hi Serenity Hue Team,
 I recently reviewed your Shopify store, Serenity Hue, and identified a few opportunities to improve its performance, user experience, and conversion rates.
 Here are some areas worth improving:
